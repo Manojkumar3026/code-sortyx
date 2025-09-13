@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coupon Code</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f5f5f5; text-align: center; }
+    .banner { background: #e91e63; color: #fff; padding: 40px 20px; border-radius: 0 0 20px 20px; }
+    .coupon-box { background: #fff; margin: 20px; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+    .coupon-code { font-size: 28px; font-weight: bold; color: #e91e63; margin: 20px 0; }
+    .redeem-btn { background: #e91e63; color: #fff; border: none; padding: 15px; width: 100%; border-radius: 5px; cursor: pointer; font-size: 18px; }
+    .redeem-btn:hover { background: #c2185b; }
+    .secondary-btn { background: #fff; border: 1px solid #ccc; padding: 12px; width: 100%; border-radius: 5px; cursor: pointer; font-size: 16px; margin-top: 10px; }
+    @media(max-width:600px){
+      .coupon-code { font-size: 22px; }
+      .redeem-btn, .secondary-btn { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1>Coupon Code</h1>
+  </div>
+
+  <div class="coupon-box">
+    <div class="coupon-code">SALE25OFF</div>
+    <p>Valid until <b>13 Oct 2025</b></p>
+    <button onclick="copyCode()" class="secondary-btn">Copy Code</button>
+    <button class="redeem-btn" onclick="window.location.href='https://example.com/redeem'">Redeem Now</button>
+    <button class="secondary-btn" onclick="window.location.href='https://maps.google.com/?q=Sortyx Store Location'">View Location</button>
+  </div>
+
+  <script>
+    function copyCode() {
+      navigator.clipboard.writeText("SALE25OFF");
+      alert("Coupon code copied!");
+    }
+  </script>
+</body>
+</html>
